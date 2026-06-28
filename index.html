@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Text Communicator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Send Text to API</h2>
+        
+        <form id="apiForm">
+            <label for="userInput">Enter your message:</label>
+            <textarea id="userInput" placeholder="Type something here..." required></textarea>
+            
+            <button type="submit" id="submitBtn">Send to API</button>
+        </form>
+
+        <div class="response-box" id="responseBox">
+            <h3>API Response:</h3>
+            <p id="responseText">Response will appear here...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
